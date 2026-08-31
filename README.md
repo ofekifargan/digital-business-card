@@ -15,11 +15,7 @@ This project is a personal digital business card created using HTML and CSS only
 - Contact section
 - GitHub and LinkedIn links
 
-## Before submitting
-Replace:
-- `YOUR-USERNAME` with your GitHub username.
-- `YOUR-PROFILE` with your LinkedIn profile slug.
-- The placeholder email and phone number.
-- The profile image URL if you want to use another image.
-
-Then upload the project to a public GitHub repository and enable GitHub Pages.
+## Submission notes
+- The project includes the required contact details, profile image, GitHub link and LinkedIn link.
+- The email and phone number are intentionally fictional, which is allowed by the assignment.
+- The project is ready to be hosted in a public GitHub repository with GitHub Pages enabled.
