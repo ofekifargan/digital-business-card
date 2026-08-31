@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal digital business card and portfolio">
+  <title>Ofek Ifargan | Digital Business Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <input type="checkbox" id="theme-toggle" class="theme-checkbox">
+
+  <div class="site-wrapper">
+    <header class="topbar">
+      <a class="logo" href="#home">OI.</a>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <label for="theme-toggle" class="theme-button" aria-label="Toggle dark and light mode">
+        <span class="sun">☀</span>
+        <span class="moon">☾</span>
+      </label>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">HELLO, I'M</p>
+          <h1>Ofek Ifargan</h1>
+          <h2>Computer Science Student</h2>
+
+          <p class="hero-text">
+            I enjoy turning ideas into clear, practical digital solutions.
+            My interests include software development, data, algorithms and product thinking.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary-btn" href="#projects">View My Projects</a>
+            <a class="btn secondary-btn" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="social-links" aria-label="Social links">
+            <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrap">
+          <div class="profile-frame">
+            <img
+              class="profile-image"
+              src="profile.png"
+              alt="Profile portrait">
+          </div>
+          <div class="floating-card">
+            <span class="status-dot"></span>
+            Open to opportunities
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <p class="section-kicker">01 / ABOUT</p>
+          <h2>A little about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card large-card">
+            <p>
+              I am a Computer Science student with a strong interest in technology,
+              problem solving and building useful products. I enjoy learning new tools,
+              working on challenging projects and combining analytical thinking with
+              a clean and user-friendly approach.
+            </p>
+            <p>
+              During my studies I have worked with programming, databases, algorithms
+              and data-oriented projects. I am especially interested in projects that
+              connect technology, people and real-world needs.
+            </p>
+          </div>
+
+          <div class="mini-card">
+            <span class="mini-number">03+</span>
+            <span class="mini-label">Featured projects</span>
+          </div>
+
+          <div class="mini-card">
+            <span class="mini-number">05+</span>
+            <span class="mini-label">Technical skills</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading">
+          <p class="section-kicker">02 / SKILLS</p>
+          <h2>Tools I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-icon">&lt;/&gt;</span>
+            <h3>Programming</h3>
+            <p>Python, C++, HTML, CSS</p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-icon">DB</span>
+            <h3>Data & Databases</h3>
+            <p>SQL, relational databases, data analysis</p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-icon">A*</span>
+            <h3>Algorithms</h3>
+            <p>Graph algorithms, dynamic programming, search</p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-icon">PM</span>
+            <h3>Project Thinking</h3>
+            <p>Planning, teamwork, requirements and execution</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">03 / PROJECTS</p>
+          <h2>Selected work</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-tag">C++</span>
+            </div>
+            <h3>Stable Tower</h3>
+            <p>
+              An algorithmic project focused on building a valid tower structure
+              while applying data-structure and problem-solving principles.
+            </p>
+            <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">
+              View project →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-tag">Python</span>
+            </div>
+            <h3>Data Analysis</h3>
+            <p>
+              A data-oriented project using Python to explore, organize and visualize
+              information and extract meaningful insights.
+            </p>
+            <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">
+              View project →
+            </a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-tag">HTML / CSS</span>
+            </div>
+            <h3>Digital Business Card</h3>
+            <p>
+              A responsive personal portfolio built using semantic HTML and external CSS,
+              including a CSS-only light and dark mode.
+            </p>
+            <a href="#home">View project →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card">
+          <div>
+            <p class="section-kicker">04 / CONTACT</p>
+            <h2>Let's connect.</h2>
+            <p>
+              Looking for a motivated student with curiosity, strong learning skills
+              and a passion for technology? I'd be happy to hear from you.
+            </p>
+          </div>
+
+          <address class="contact-details">
+            <a href="mailto:ofek.example@email.com">
+              <span>Email</span>
+              ofek.example@email.com
+            </a>
+
+            <a href="tel:+972501234567">
+              <span>Phone</span>
+              +972 50-123-4567
+            </a>
+
+            <a href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              View profile
+            </a>
+
+            <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span>
+              View repositories
+            </a>
+          </address>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Designed & built with HTML + CSS.</p>
+      <a href="#home">Back to top ↑</a>
+    </footer>
+  </div>
+</body>
+</html>
